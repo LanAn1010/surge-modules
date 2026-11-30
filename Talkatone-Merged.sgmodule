@@ -1,7 +1,7 @@
 #!name=Talkatone 合并版
 #!desc=LOWERTOP 去广告规则集 + thNylHx 服务规则集合并。广告域名拦截，Talkatone 本体走服务策略，策略可在模块编辑页修改。
-#!arguments=拦截策略:REJECT,服务策略:PROXY
-#!arguments-desc=拦截策略：广告域名处理方式，默认 REJECT，可改 REJECT-DROP\n服务策略：Talkatone 本体域名和语音 IP 段走哪个策略，默认 PROXY，可填 DIRECT 或你的策略组名
+#!arguments=拦截策略:REJECT-DROP,服务策略:PROXY
+#!arguments-desc=拦截策略：广告域名处理方式，默认 REJECT-DROP，可改 REJECT\n服务策略：Talkatone 本体域名和语音 IP 段走哪个策略，默认 PROXY，可填 DIRECT 或你的策略组名
 
 [Rule]
 # ===== 广告拦截（LOWERTOP TalkatoneAntiAds）=====
