@@ -1,0 +1,43 @@
+#!name=酷狗 纯去广告
+#!desc=只拦酷狗的广告/推广/统计域名（REJECT），无脚本、无 MITM、不碰任何会员接口。规则整理自 fmz200 广告拦截合集、BanProgramAD 等公开规则。
+
+[Rule]
+# 广告下发
+DOMAIN,adservice.kugou.com,REJECT
+DOMAIN,adserviceretry.kugou.com,REJECT
+DOMAIN,ads.service.kugou.com,REJECT
+DOMAIN,adsfile.bssdlbig.kugou.com,REJECT
+DOMAIN,gad.kugou.com,REJECT
+DOMAIN,gg.kugou.com,REJECT
+DOMAIN,mvads.kugou.com,REJECT
+DOMAIN,d.kugou.com,REJECT
+DOMAIN,pgdt.gtimg.com,REJECT
+DOMAIN,adsmind.gdtimg.com,REJECT
+# 游戏/安装推广
+DOMAIN,game.kugou.com,REJECT
+DOMAIN,gamebox.kugou.com,REJECT
+DOMAIN,install.kugou.com,REJECT
+DOMAIN,install2.kugou.com,REJECT
+DOMAIN,downmobile.kugou.com,REJECT
+DOMAIN,kuaikaiapp.com,REJECT
+DOMAIN,g.koowo.com,REJECT
+# 统计/日志/推送推广
+DOMAIN,kgmobilestat.kugou.com,REJECT
+DOMAIN,kgmobilestatbak.kugou.com,REJECT
+DOMAIN,mobilelog.kugou.com,REJECT
+DOMAIN,log.stat.kugou.com,REJECT
+DOMAIN,log.web.kugou.com,REJECT
+DOMAIN,rtmonitor.kugou.com,REJECT
+DOMAIN,tj.kugou.com,REJECT
+DOMAIN,minidcsc.kugou.com,REJECT
+DOMAIN,mo.kugou.com,REJECT
+DOMAIN,p.kugou.com,REJECT
+DOMAIN,sdn.kugou.com,REJECT
+DOMAIN,gcapi.sy.kugou.com,REJECT
+DOMAIN,nbcollect.kugou.com,REJECT
+DOMAIN,msg.mobile.kugou.com,REJECT
+DOMAIN,push.mobile.kugou.com,REJECT
+DOMAIN,update.mobile.kugou.com,REJECT
+DOMAIN-KEYWORD,searchrecommend.kugou.com,REJECT
+DOMAIN-KEYWORD,nbcollectretry.kugou.com,REJECT
+DOMAIN-KEYWORD,rtmretry.kugou.com,REJECT
