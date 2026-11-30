@@ -1,0 +1,9 @@
+#!name=动卡空间 去开屏广告
+#!desc=拦截动卡空间开屏广告：拒绝启动配置接口 + 中信图片云的开屏尺寸图片。规则摘自 blackmatrix7/ios_rule_script 的 AdvertisingLite 合集。需要开启 MITM 并信任证书。
+
+[URL Rewrite]
+^https?:\/\/m\.creditcard\.ecitic\.com\/citiccard\/mbk\/appspace-getway\/getWay\/dkkj-system-web\/system\/v\d\/init-config - reject
+^https?:\/\/imcs\.citicbank\.com\/cloud\/.+(1125.+2436|1242.+2688|750.+1638|563.+1218) - reject
+
+[MITM]
+hostname = %APPEND% m.creditcard.ecitic.com, imcs.citicbank.com
