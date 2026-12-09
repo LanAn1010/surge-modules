@@ -1,0 +1,10 @@
+#!name=Forward
+#!desc=Crack
+#!category=Forward
+#!arguments=Mock:"https://mock.forward1.workers.dev/forward"
+
+[URL Rewrite]
+^https:\/\/fluxapi\.vvebo\.vip\/v1\/(purchase\/iap\/subscription) {{{Mock}}}/v1/$1 header
+
+[MITM]
+hostname = %INSERT% fluxapi.vvebo.vip
