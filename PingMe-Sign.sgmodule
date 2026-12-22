@@ -1,0 +1,11 @@
+#!name=PingMe 签到+视频奖励
+#!desc=ZenmoFeiShi PingMe Surge 版：打开 PingMe App「我的」页等待余额加载自动获取 CK，之后每天 08:25 自动签到 + 5 次视频奖励。脚本本体为作者原版 QX 脚本，经适配层在 Surge 运行。
+#!author=ZenmoFeiShi (adapted for Surge)
+
+[Script]
+PingMe-抓CK = type=http-request, pattern=^https:\/\/api\.pingmeapp\.net\/app\/(queryBalanceAndBonus|getProfile|getInviteCode|queryInviteInfo), script-path=https://cdn.jsdelivr.net/gh/LanAn1010/surge-modules@main/pingme_surge.js, timeout=20
+PingMe-邀请码 = type=http-response, pattern=^https:\/\/api\.pingmeapp\.net\/app\/getInviteCode, script-path=https://cdn.jsdelivr.net/gh/LanAn1010/surge-modules@main/pingme_surge.js, requires-body=true, max-size=1048576, timeout=20
+PingMe签到与5次视频 = type=cron, cronexp="25 8 * * *", script-path=https://cdn.jsdelivr.net/gh/LanAn1010/surge-modules@main/pingme_surge.js, timeout=300, wake-system=true
+
+[MITM]
+hostname = %APPEND% api.pingmeapp.net
