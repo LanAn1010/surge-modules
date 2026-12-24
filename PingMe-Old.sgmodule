@@ -6,5 +6,8 @@
 PingMe获取签到参数 = type=http-request, pattern=^https:\/\/api\.pingmeapp\.net\/app\/queryBalanceAndBonus, script-path=https://cdn.jsdelivr.net/gh/LanAn1010/surge-modules@main/pingme_get_cookie_surge.js, timeout=60
 PingMe签到 = type=cron, cronexp="0 */3 * * *", script-path=https://cdn.jsdelivr.net/gh/fmz200/wool_scripts@main/Scripts/PingMe/PingMeSignin.js, timeout=300, wake-system=true
 
+[Rule]
+DOMAIN,api.pingmeapp.net,DIRECT
+
 [MITM]
 hostname = %APPEND% api.pingmeapp.net
